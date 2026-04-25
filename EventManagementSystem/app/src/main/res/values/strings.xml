@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">OccasionHub</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="choose"><b>All-in-One Platform:</b> From event creation to post-event analysis, our platform covers every step of the event lifecycle.<br /> <b>User-Friendly:</b> Designed with simplicity in mind, our system is intuitive for both beginners and seasoned event planners.<br /> <b>Real-Time Collaboration:</b> Seamlessly collaborate with teams, vendors, and attendees, ensuring everyone is on the same page.<br /> <b>Customer Support:</b> Our dedicated support team is always available to assist you and ensure your event goes off without a hitch.</string>
+    <string name="what_we_do">We offer a fully integrated event management system that allows you to: <br />Plan and Organize: Easily create, schedule, and manage all types of events from start to finish. <br />Collaboration: Coordinate with vendors, speakers, and attendees in one centralized platform. <br />Automation: Save time with automated reminders, registrations, and communications. <br />Analytics: Track and analyze event performance with insightful reports to ensure success. <br />Customization: Tailor your event pages and agendas to meet the unique needs of your guests and stakeholders.</string>
+</resources>

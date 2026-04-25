@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="options_list">
+    <item name="birthday" type="string" format="string">Birthday</item>
+    <item name="wedding" type="string" format="string">Wedding</item>
+    <item name="anniversary" type="string" format="string">Anniversary</item>
+    <item name="engagement" type="string" format="string">Engagement</item>
+    <item name="other_party" type="string" format="string">Other Party</item>
+    </string-array>
+</resources>

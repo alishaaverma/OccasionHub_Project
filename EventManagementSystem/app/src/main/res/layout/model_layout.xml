@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    android:id="@+id/cardView"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardBackgroundColor="@color/backgroundcolor"
+    app:contentPadding="15dp"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="5dp"
+    android:layout_marginLeft="10dp"
+    android:layout_marginRight="10dp"
+    app:cardUseCompatPadding="true">
+
+    <RelativeLayout
+        android:id="@+id/mlayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="25dp">
+        <TextView
+            android:id="@+id/f_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/adlam_display"
+            android:text="name of feedbacker"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="22dp" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"
+            android:background="@color/light"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:id="@+id/feed_backs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:fontFamily="@font/castoro"
+            android:text="All feedbacks"
+            android:textColor="@color/white"
+            android:textSize="20dp"
+            android:textStyle="bold" />
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/showreply"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/adlam_display"
+            android:text="show"
+            android:gravity="start"
+            android:layout_marginTop="70dp"
+            android:textColor="@color/light"
+            android:textSize="18dp" />
+        <TextView
+            android:id="@+id/reply"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/adlam_display"
+            android:text="reply"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="70dp"
+            android:textColor="@color/light"
+            android:textSize="18dp" />
+        </RelativeLayout>
+        <LinearLayout
+            android:id="@+id/rlayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:background="@color/light"
+            android:layout_marginTop="65dp"
+            android:padding="10dp"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/seereply"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/alice"
+                android:text="All reply"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:textSize="17dp" />
+        </LinearLayout>
+        <RelativeLayout
+            android:id="@+id/flayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="65dp"
+            android:visibility="gone">
+    <LinearLayout
+        android:id="@+id/r"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/border">
+        <EditText
+            android:id="@+id/feedbackreply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/abhaya_libre"
+            android:hint="reply..."
+            android:backgroundTint="@color/light"
+            android:textColorHint="@color/gray"
+            android:textColor="@color/black"
+            android:textSize="20dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:inputType="textMultiLine"/>
+    </LinearLayout>
+            <Button
+                android:id="@+id/sendreply"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/r"
+                android:layout_marginLeft="7dp"
+                android:textSize="16dp"
+                android:backgroundTint="@color/black"
+                android:padding="5dp"
+                android:text="send"/>
+        </RelativeLayout>
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

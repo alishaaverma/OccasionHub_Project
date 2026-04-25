@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="person_list">
+        <item name="100" type="string" format="string">100</item>
+        <item name="300" type="string" format="string">300</item>
+        <item name="500" type="string" format="string">500</item>
+        <item name="700" type="string" format="string">700</item>
+        <item name="1000" type="string" format="string">1000</item>
+        <item name="1500" type="string" format="string">1500</item>
+        <item name="2000" type="string" format="string">2000</item>
+        <item name="2500" type="string" format="string">2500</item>
+        <item name="3000" type="string" format="string">3000</item>
+        <item name="3500" type="string" format="string">3500</item>
+        <item name="4000" type="string" format="string">4000</item>
+        <item name="4500" type="string" format="string">4500</item>
+        <item name="5000" type="string" format="string">5000</item>
+    </string-array>
+</resources>

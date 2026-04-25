@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".User_Profile"
+    android:orientation="vertical">
+
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundcolor">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="80dp"
+            android:background="@drawable/profile"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="35dp"
+            android:fontFamily="@font/candal"
+            android:text="Hello user,"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="25dp" />
+        <TextView
+            android:id="@+id/showemail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/abhaya_libre_bold"
+            android:textAlignment="center"
+            android:layout_marginTop="5dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:textColor="@color/light"
+            android:textSize="40dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:fontFamily="@font/candal"
+            android:text="this is your profile"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="25dp" />
+        <TextView
+            android:id="@+id/book"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Booking for events"
+            android:textAlignment="center"
+            android:textSize="20dp"
+            android:background="@color/light"
+            android:padding="5dp"
+            android:layout_gravity="center"
+            android:layout_marginRight="40dp"
+            android:layout_marginLeft="40dp"
+            android:layout_marginTop="30dp"
+            android:textColor="@color/backgroundcolor"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/bookingStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="See Booking Status"
+            android:textAlignment="center"
+            android:textSize="20dp"
+            android:background="@color/light"
+            android:padding="5dp"
+            android:layout_gravity="center"
+            android:layout_marginRight="40dp"
+            android:layout_marginLeft="40dp"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/backgroundcolor"
+            android:textStyle="bold"/>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="55dp">
+            <Button
+                android:id="@+id/userresetpassword"
+                android:layout_width="180dp"
+                android:layout_height="70dp"
+                android:layout_toRightOf="@id/userlogout"
+                android:layout_marginLeft="10dp"
+                android:backgroundTint="@color/black"
+                android:text="Reset Password"
+                android:textColor="@color/light"
+                android:textSize="17dp"
+                android:layout_marginRight="15dp"/>
+            <Button
+                android:id="@+id/userlogout"
+                android:layout_width="180dp"
+                android:layout_height="70dp"
+                android:backgroundTint="@color/black"
+                android:text="User Logout"
+                android:textColor="@color/light"
+                android:textSize="17dp"
+                android:layout_marginLeft="15dp"/>
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="130dp">
+            <ImageView
+                android:id="@+id/lo"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="100dp"
+                android:background="@drawable/baseline_keyboard_backspace_24" />
+            <TextView
+                android:id="@+id/btngoback"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/lo"
+                android:padding="10dp"
+                android:text="Go Back"
+                android:textColor="@color/light"
+                android:layout_marginTop="90dp"
+                android:textSize="20dp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+    </LinearLayout>
+</ScrollView>
+</LinearLayout>

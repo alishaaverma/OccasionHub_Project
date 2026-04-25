@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098182845621",
+    "project_id": "eventmanagementsystem-1ff02",
+    "storage_bucket": "eventmanagementsystem-1ff02.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098182845621:android:d61a4c37e097d263700afc",
+        "android_client_info": {
+          "package_name": "com.example.eventmanagementsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLMnKnjc4oZIAbXSqvByYsS67D3bgSaPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
